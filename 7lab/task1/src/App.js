@@ -1,0 +1,16 @@
+import Header from "./components/Header";
+import Content from "./components/Content";
+import Image from "./components/Image";
+import "./style.css";
+
+function App() {
+  return (
+    <>
+      <Header />
+      <Content />
+      <Image />
+    </>
+  );
+}
+
+export default App;
