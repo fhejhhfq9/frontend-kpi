@@ -1,13 +1,13 @@
 {
   "files": {
-    "main.css": "/frontend-kpi/7lab/task1/public/index.html/static/css/main.3695e445.css",
-    "main.js": "/frontend-kpi/7lab/task1/public/index.html/static/js/main.29bd4e5f.js",
-    "index.html": "/frontend-kpi/7lab/task1/public/index.html/index.html",
-    "main.3695e445.css.map": "/frontend-kpi/7lab/task1/public/index.html/static/css/main.3695e445.css.map",
-    "main.29bd4e5f.js.map": "/frontend-kpi/7lab/task1/public/index.html/static/js/main.29bd4e5f.js.map"
+    "main.css": "./static/css/main.3695e445.css",
+    "main.js": "./static/js/main.d9a37644.js",
+    "index.html": "./index.html",
+    "main.3695e445.css.map": "./static/css/main.3695e445.css.map",
+    "main.d9a37644.js.map": "./static/js/main.d9a37644.js.map"
   },
   "entrypoints": [
     "static/css/main.3695e445.css",
-    "static/js/main.29bd4e5f.js"
+    "static/js/main.d9a37644.js"
   ]
 }
