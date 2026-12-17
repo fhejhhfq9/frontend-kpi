@@ -438,9 +438,7 @@ blockquote footer small {
     .split {
         grid-template-columns:1fr;
     }
-    .topbar address {
-        display:none;
-    }
+    
     .navbar {
         flex-wrap:wrap;
         justify-content:center;
@@ -460,6 +458,9 @@ blockquote footer small {
     .topbar .row {
         flex-wrap:wrap;
         justify-content:center;
+    }
+    .home .btn {
+        display:none;
     }
     .search {
         width:50%;
